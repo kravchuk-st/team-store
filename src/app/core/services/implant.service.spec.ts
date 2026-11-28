@@ -20,7 +20,7 @@ describe('ImplantService', () => {
 
   it('requests the catalog json with GET', () => {
     service.getAll().subscribe();
-    const req = http.expectOne('/data/implants.json');
+    const req = http.expectOne('data/implants.json');
     expect(req.request.method).toBe('GET');
     req.flush([]);
   });
@@ -29,7 +29,7 @@ describe('ImplantService', () => {
     const data = [{ id: 'a', name: 'A', price: 1, category: 'head' }] as ImplantDto[];
     let result: ImplantDto[] | undefined;
     service.getAll().subscribe((r) => (result = r));
-    http.expectOne('/data/implants.json').flush(data);
+    http.expectOne('data/implants.json').flush(data);
     expect(result).toEqual(data);
   });
 
@@ -37,7 +37,7 @@ describe('ImplantService', () => {
     let failed = false;
     service.getAll().subscribe({ error: () => (failed = true) });
     http
-      .expectOne('/data/implants.json')
+      .expectOne('data/implants.json')
       .flush('boom', { status: 500, statusText: 'Server Error' });
     expect(failed).toBe(true);
   });
