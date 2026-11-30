@@ -44,8 +44,8 @@
 |-----|-----|
 | Deploy | https://kravchuk-st.github.io/team-store/ |
 | Репозиторий | https://github.com/kravchuk-st/team-store |
-| Доска задач | _to do_ |
-| Мое интервью | _to do_ |
+| Доска задач | https://trello.com/b/AgmiJRsM/cybershop|
+| Мое интервью (onqqr) | https://youtu.be/JMIYsPEhZ_M |
 
 
 ## Как проверить приложение
