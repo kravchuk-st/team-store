@@ -7,7 +7,7 @@ import { ImplantDto } from '../models/implant.model';
 export class ImplantService {
   private readonly http = inject(HttpClient);
 
-  private readonly catalogUrl = '/data/implants.json';
+  private readonly catalogUrl = 'data/implants.json';
 
   getAll(): Observable<ImplantDto[]> {
     return this.http.get<ImplantDto[]>(this.catalogUrl);
