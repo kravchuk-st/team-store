@@ -32,7 +32,7 @@
    - `src/app/pages/catalog/catalog-query.ts`: фильтрация, сортировка и группировка каталога.
 4. **Unit-тесты** (Vitest + Angular TestBed) - 13 файлов, 116 тестов: логика, `CartService` (в том числе `localStorage` и повреждённые данные), `ImplantService` (`HttpTestingController`), компоненты и маршруты.
 5. **Деплой** - workflow GitHub Actions (тесты → сборка → GitHub Pages), относительные пути к ресурсам для работы на подпути `/team-store/`, `404.html` для переходов по маршрутам.
-6. **Доска задач** - GitHub Projects: задачи, ответственные и статусы.
+6. **Доска задач** - Trello: задачи, ответственные и статусы.
 
 ## Вклад напарника
 
@@ -44,8 +44,8 @@
 |-----|-----|
 | Деплой | https://kravchuk-st.github.io/team-store/ |
 | Репозиторий | https://github.com/kravchuk-st/team-store |
-| Доска задач | _TODO_ |
-| Моё интервью (кандидат: kravchuk-st) | _TODO_ |
+| Доска задач | https://trello.com/b/AgmiJRsM |
+| Моё интервью (кандидат: kravchuk-st) | https://youtu.be/sW_tg5mP-Qk |
 
 ## Как проверить приложение
 
