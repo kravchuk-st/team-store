@@ -10,7 +10,7 @@
       "D"
     ],
     "price": 4200,
-    "imageUrl": "/implants/head-1.png",
+    "imageUrl": "implants/head-1.png",
     "incompatibleWith": [
       "head-3"
     ],
@@ -31,7 +31,7 @@
       "F"
     ],
     "price": 3100,
-    "imageUrl": "/implants/head-2.png",
+    "imageUrl": "implants/head-2.png",
     "incompatibleWith": [],
     "recommendedWith": [
       "chip-2"
@@ -47,7 +47,7 @@
       "F"
     ],
     "price": 5800,
-    "imageUrl": "/implants/head-3.png",
+    "imageUrl": "implants/head-3.png",
     "incompatibleWith": [
       "head-1"
     ],
@@ -67,7 +67,7 @@
       "D"
     ],
     "price": 6500,
-    "imageUrl": "/implants/body-1.png",
+    "imageUrl": "implants/body-1.png",
     "incompatibleWith": [
       "body-3"
     ],
@@ -86,7 +86,7 @@
       "D"
     ],
     "price": 7200,
-    "imageUrl": "/implants/body-2.png",
+    "imageUrl": "implants/body-2.png",
     "incompatibleWith": [],
     "recommendedWith": [
       "head-1",
@@ -104,7 +104,7 @@
       "D"
     ],
     "price": 5400,
-    "imageUrl": "/implants/body-3.png",
+    "imageUrl": "implants/body-3.png",
     "incompatibleWith": [
       "body-1"
     ],
@@ -123,7 +123,7 @@
       "D"
     ],
     "price": 4800,
-    "imageUrl": "/implants/legs-1.png",
+    "imageUrl": "implants/legs-1.png",
     "incompatibleWith": [
       "legs-2"
     ],
@@ -144,7 +144,7 @@
       "F"
     ],
     "price": 3900,
-    "imageUrl": "/implants/legs-2.png",
+    "imageUrl": "implants/legs-2.png",
     "incompatibleWith": [
       "legs-1"
     ],
@@ -164,7 +164,7 @@
       "F"
     ],
     "price": 1500,
-    "imageUrl": "/implants/chip-1.png",
+    "imageUrl": "implants/chip-1.png",
     "incompatibleWith": [],
     "recommendedWith": [
       "head-1",
@@ -183,7 +183,7 @@
       "F"
     ],
     "price": 1800,
-    "imageUrl": "/implants/chip-2.png",
+    "imageUrl": "implants/chip-2.png",
     "incompatibleWith": [],
     "recommendedWith": [
       "legs-1",
@@ -200,7 +200,7 @@
       "F"
     ],
     "price": 2200,
-    "imageUrl": "/implants/chip-3.png",
+    "imageUrl": "implants/chip-3.png",
     "incompatibleWith": [],
     "recommendedWith": [
       "head-3"
@@ -217,7 +217,7 @@
       "F"
     ],
     "price": 2500,
-    "imageUrl": "/implants/chip-4.png",
+    "imageUrl": "implants/chip-4.png",
     "incompatibleWith": [],
     "recommendedWith": [
       "head-3",
